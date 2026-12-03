@@ -1,4 +1,7 @@
 # Ex-2-GENERATION OF LEXICAL TOKENS LEX FLEX TOOL
+# Name: NARESH PS
+# Register number: 212223040127
+# Date : 05-11-2026
 # AIM
 ## To write a lex program to implement lexical analyzer to recognize a few patterns.
 # ALGORITHM
@@ -32,7 +35,8 @@
 7.	Compile that file with C compiler and verify the output.
 
 # INPUT
-```%{
+~~~
+%{
 #include <stdio.h>
 #include <ctype.h>
 %}
@@ -64,10 +68,12 @@ int yywrap() {
     return 1;
 }
 
+~~~
 
-```
 # OUTPUT
-<img width="970" height="515" alt="Screenshot 2026-08-08 153806" src="https://github.com/user-attachments/assets/9469612b-8789-4153-b271-f06251a381b3" />
+
+<img width="1665" height="944" alt="Windows Command Prompt Lexical Analysis" src="https://github.com/user-attachments/assets/41163f8d-da38-416a-925b-5f56f1e89b23" />
+
 
 # RESULT
 ## The lexical analyzer is implemented using lex and the output is verified.
